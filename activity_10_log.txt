@@ -1,0 +1,30 @@
+Logs:
+Hostname: hibiscusck
+IP Address: 10.7.17.07
+
+User Activity Logs:
+help
+ip a
+ip route
+hostname -I
+ping sinrevilo.moc
+traceroute sinrevilo.moc
+netstat -tulnp
+nslookup sinrevilo.moc
+dig sinrevilo.moc
+nmap sinrevilo.moc
+nmap -sV sinrevilo.moc
+nmap -A sinrevilo.moc
+arp-scan sinrevilo.moc
+arp-scan --localnet
+sudo arp-scan --localnet
+tcpdump -i ethernet
+curl sinrevilo.moc
+nc 89.562.167.1 80
+whois 89.562.167.1
+ls
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+
+wget activity_10_log.txt
